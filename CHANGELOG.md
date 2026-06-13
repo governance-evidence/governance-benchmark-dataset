@@ -5,6 +5,20 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+
+- `benchmark.__version__` now matches the released version line (it had
+  stayed at 0.1.0 after the v0.2.0 release; the package version is derived
+  from this attribute, so installed metadata also reported 0.1.0).
+
+### Added
+
+- `dataset/CHECKSUMS.sha256` pinning every committed dataset file, with a
+  test that recomputes the hashes so dataset drift is always an
+  intentional, reviewed change.
+
 ## [0.2.0] - 2026-04-09
 
 Zenodo release: [10.5281/zenodo.19479343](https://doi.org/10.5281/zenodo.19479343).
