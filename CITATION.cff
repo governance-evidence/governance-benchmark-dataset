@@ -11,7 +11,7 @@ date-released: "2026-06-13"
 license: CC-BY-4.0
 repository-code: "https://github.com/governance-evidence/governance-benchmark-dataset"
 url: "https://github.com/governance-evidence/governance-benchmark-dataset"
-doi: "10.5281/zenodo.19479343"  # v0.2.0 version DOI
+doi: "10.5281/zenodo.20674079"  # v0.2.1 version DOI
 identifiers:
   - type: doi
     value: "10.5281/zenodo.19248722"
