@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-06-13
+
 ### Fixed
 
 - `benchmark.__version__` now matches the released version line (it had
@@ -15,6 +17,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Hugging Face dataset card under `huggingface/README.md`; the
+  `dev404ai/governance-benchmark-dataset` mirror is synced from tagged
+  releases by `_huggingface/sync_hf_governance-benchmark-dataset.sh` in the
+  development workspace.
 - `dataset/CHECKSUMS.sha256` pinning every committed dataset file, with a
   test that recomputes the hashes so dataset drift is always an
   intentional, reviewed change.

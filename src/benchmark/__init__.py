@@ -61,7 +61,7 @@ from benchmark.types import (
     StructuralBreak,
 )
 
-__version__ = "0.2.0"
+__version__ = "0.2.1"
 ROOT_API_STABILITY = "stable"
 
 __all__ = [

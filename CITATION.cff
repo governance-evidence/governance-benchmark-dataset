@@ -6,8 +6,8 @@ authors:
   - given-names: Oleg
     family-names: Solozobov
     orcid: "https://orcid.org/0009-0009-0105-7459"
-version: 0.2.0
-date-released: "2026-04-09"
+version: 0.2.1
+date-released: "2026-06-13"
 license: CC-BY-4.0
 repository-code: "https://github.com/governance-evidence/governance-benchmark-dataset"
 url: "https://github.com/governance-evidence/governance-benchmark-dataset"
